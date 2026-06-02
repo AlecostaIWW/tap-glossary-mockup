@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAP Glossary — Mockup</title>
+<style>
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #f5f0e8;
+    margin: 0;
+    padding: 40px 20px 80px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== THE ATTACHMENT PROJECT — GLOSSARY (WordPress content block) ===== -->
+<!-- Scoped under .tap-glossary, literal hex values, no <header> tag, no sticky positioning -->
+
+<style>
+.tap-glossary{
+  color:#3a3550;
+  line-height:1.7;
+  max-width:1120px;
+  margin:0 auto;
+  padding:0 4px;
+  -webkit-font-smoothing:antialiased;
+}
+.tap-glossary *{box-sizing:border-box;}
+
+/* ---------- HERO ---------- */
+.tap-gl-hero{
+  background:#FBF6E9 !important;
+  border-radius:20px;
+  padding:48px 48px 44px;
+  margin-bottom:30px;
+}
+.tap-gl-label{
+  display:inline-block;
+  font-size:.78rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  font-weight:700;
+  color:#c97b66 !important;
+  margin-bottom:14px;
+}
+.tap-glossary .tap-gl-hero h1{
+  color:#2A2053 !important;
+  font-size:clamp(1.9rem,3.8vw,2.8rem);
+  line-height:1.15;
+  margin:0 0 16px;
+}
+.tap-gl-hero p{
+  font-size:1.08rem;
+  color:#3a3550;
+  margin:0;
+  max-width:740px;
+}
+
+/* ---------- A–Z NAVIGATION ---------- */
+.tap-az{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  justify-content:center;
+  padding:18px;
+  background:#FFFFFF !important;
+  border:1px solid #efe7d8;
+  border-radius:16px;
+  box-shadow:0 4px 16px rgba(42,32,83,.05);
+  margin-bottom:40px;
+}
+.tap-glossary .tap-az a,
+.tap-glossary .tap-az a:link,
+.tap-glossary .tap-az a:visited{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:38px; height:38px;
+  border-radius:10px;
+  background:#FBF6E9 !important;
+  color:#2A2053 !important;
+  font-weight:700;
+  text-decoration:none !important;
+  transition:background .2s ease, color .2s ease, transform .2s ease;
+}
+.tap-glossary .tap-az a:hover{
+  background:#E8A798 !important;
+  color:#FFFFFF !important;
+  transform:translateY(-2px);
+}
+.tap-az .tap-az-off{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:38px; height:38px;
+  border-radius:10px;
+  color:#cfc6b8;
+  font-weight:700;
+  cursor:default;
+}
+
+/* ---------- LETTER SECTIONS ---------- */
+.tap-gl-section{
+  margin-bottom:44px;
+  scroll-margin-top:110px;
+}
+.tap-gl-letter{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin:0 0 22px;
+}
+.tap-gl-letter .l{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:46px; height:46px;
+  border-radius:12px;
+  background:#2A2053 !important;
+  color:#FFFFFF !important;
+  font-size:1.4rem;
+  font-weight:700;
+  flex:0 0 auto;
+}
+.tap-gl-letter .bar{
+  flex:1;
+  height:2px;
+  background:#efe7d8;
+}
+
+/* ---------- TERM CARDS ---------- */
+.tap-gl-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:20px;
+}
+.tap-gl-card{
+  background:#FFFFFF !important;
+  border:1px solid #efe7d8;
+  border-radius:16px;
+  padding:24px 24px 22px;
+  box-shadow:0 4px 16px rgba(42,32,83,.05);
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  display:flex;
+  flex-direction:column;
+}
+.tap-gl-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 30px rgba(42,32,83,.1);
+  border-color:#E8A798;
+}
+.tap-glossary .tap-gl-card h3{
+  color:#2A2053 !important;
+  font-size:1.15rem;
+  line-height:1.3;
+  margin:0 0 10px;
+}
+.tap-gl-card p{
+  font-size:.97rem;
+  color:#3a3550;
+  margin:0 0 16px;
+  flex:1;
+}
+.tap-glossary .tap-gl-card a.tap-gl-link,
+.tap-glossary .tap-gl-card a.tap-gl-link:link,
+.tap-glossary .tap-gl-card a.tap-gl-link:visited{
+  align-self:flex-start;
+  font-weight:700;
+  font-size:.9rem;
+  color:#c97b66 !important;
+  text-decoration:none !important;
+  transition:padding-right .2s ease;
+}
+.tap-gl-card a.tap-gl-link::after{content:" \2192";}
+.tap-gl-card a.tap-gl-link:hover{padding-right:6px;}
+.tap-gl-card a.tap-gl-link:focus-visible{outline:2px solid #E8A798; outline-offset:3px; border-radius:4px;}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:600px){
+  .tap-gl-hero{padding:36px 22px;}
+  .tap-gl-grid{grid-template-columns:1fr;}
+  .tap-glossary .tap-az a, .tap-az .tap-az-off{width:32px; height:32px; font-size:.9rem;}
+}
+</style>
+
+<div class="tap-glossary">
+
+  <!-- HERO -->
+  <div class="tap-gl-hero">
+    <span class="tap-gl-label">Glossary</span>
+    <h1>Attachment &amp; Emotional Regulation Glossary</h1>
+    <p>Understanding the language of attachment, emotion, and the nervous system makes it easier to make sense of your own patterns — and your relationships. This glossary breaks down key terms from attachment theory, therapy, and emotion regulation in plain language, with links to explore each one further.</p>
+  </div>
+
+  <!-- A–Z NAVIGATION -->
+  <nav class="tap-az" aria-label="Jump to letter">
+    <a href="#g-a">A</a>
+    <span class="tap-az-off">B</span>
+    <a href="#g-c">C</a>
+    <a href="#g-d">D</a>
+    <a href="#g-e">E</a>
+    <a href="#g-f">F</a>
+    <span class="tap-az-off">G</span>
+    <span class="tap-az-off">H</span>
+    <a href="#g-i">I</a>
+    <span class="tap-az-off">J</span>
+    <span class="tap-az-off">K</span>
+    <span class="tap-az-off">L</span>
+    <a href="#g-m">M</a>
+    <span class="tap-az-off">N</span>
+    <span class="tap-az-off">O</span>
+    <a href="#g-p">P</a>
+    <span class="tap-az-off">Q</span>
+    <span class="tap-az-off">R</span>
+    <a href="#g-s">S</a>
+    <a href="#g-t">T</a>
+    <span class="tap-az-off">U</span>
+    <a href="#g-v">V</a>
+    <a href="#g-w">W</a>
+    <span class="tap-az-off">X</span>
+    <span class="tap-az-off">Y</span>
+    <span class="tap-az-off">Z</span>
+  </nav>
+
+  <!-- ===== A ===== -->
+  <section class="tap-gl-section" id="g-a">
+    <div class="tap-gl-letter"><span class="l">A</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Attachment Behavioral System</h3>
+        <p>An innate motivational system, first described by Bowlby, that drives us to seek closeness to caregivers — and later partners — when we feel distressed or unsafe, and to relax once that closeness restores a sense of security.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/attachment-theory/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Autonomic Nervous System (ANS)</h3>
+        <p>The part of the nervous system that runs automatic functions like heart rate and breathing. It constantly shifts between activation and calm, shaping how we react to both threat and connection in relationships.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== C ===== -->
+  <section class="tap-gl-section" id="g-c">
+    <div class="tap-gl-letter"><span class="l">C</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Caregiver Attunement</h3>
+        <p>A caregiver's ability to accurately read and respond to a child's emotional signals. Consistent attunement is one of the foundations of secure attachment.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/how-to-be-a-secure-base/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Caregiver Responsivity</h3>
+        <p>How reliably and sensitively a caregiver meets a child's needs. High responsivity teaches a child that others can be trusted and that their feelings matter.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/secure-attachment-style-infants/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>CBT (Cognitive Behavioral Therapy)</h3>
+        <p>A structured, evidence-based therapy that targets the links between thoughts, feelings, and behaviors. It's often used to address the anxious or avoidant patterns that insecure attachment can produce.</p>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Co-Regulation</h3>
+        <p>Calming down through connection with another person — a steady voice, a soothing presence. In early life it's how children settle their emotions before they can self-soothe on their own.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/affect-regulation-development/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Cognitive Reappraisal</h3>
+        <p>An emotion-regulation strategy that involves reframing a situation to change its emotional impact. It's generally linked to better wellbeing than pushing feelings down.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/emotional-regulation/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Cognitive Schema</h3>
+        <p>A deep-seated mental framework about yourself, others, and the world, formed early in life. Maladaptive schemas can keep insecure attachment patterns running well into adulthood.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/early-maladaptive-schemas/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Cortisol</h3>
+        <p>The body's primary stress hormone. Chronic relational stress and insecure attachment have been associated with dysregulated cortisol responses over time.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/attachment-styles-and-stress-responses/">Learn more</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== D ===== -->
+  <section class="tap-gl-section" id="g-d">
+    <div class="tap-gl-letter"><span class="l">D</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>DERS (Difficulties in Emotion Regulation Scale)</h3>
+        <p>A widely used questionnaire that measures problems with understanding, accepting, and managing emotions across several distinct dimensions.</p>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>DERS-16</h3>
+        <p>A shorter, 16-item version of the DERS that captures the same core difficulties with emotion regulation in far less time.</p>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Dissociation</h3>
+        <p>A sense of disconnection from your thoughts, feelings, body, or surroundings. It can be a protective response to overwhelming stress, and is often linked to disorganized attachment.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/psychology/attachment-trauma/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Distress Tolerance</h3>
+        <p>The capacity to sit with painful emotions without acting on them impulsively. Low distress tolerance can fuel reactive, escalating behaviors in relationships.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/intense-emotions-introduction/">Learn more</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== E ===== -->
+  <section class="tap-gl-section" id="g-e">
+    <div class="tap-gl-letter"><span class="l">E</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>EMDR (Eye Movement Desensitization and Reprocessing)</h3>
+        <p>A structured trauma therapy that uses guided eye movements, or other bilateral stimulation, to help the brain reprocess distressing memories so they lose their charge.</p>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Emotion Dysregulation</h3>
+        <p>Difficulty managing the intensity or duration of emotions. It's a common thread across insecure attachment styles, showing up as emotional flooding or as shutdown.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/insecure-attachment-emotional-dysregulation/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Expressive Suppression</h3>
+        <p>Holding back the outward signs of an emotion while still feeling it inside. Habitual suppression is associated with more avoidant patterns and poorer wellbeing.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== F ===== -->
+  <section class="tap-gl-section" id="g-f">
+    <div class="tap-gl-letter"><span class="l">F</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Felt Safety</h3>
+        <p>The subjective, body-level sense of being safe with another person — not just objective safety. It's what allows the attachment system to settle and connection to deepen.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/secure-attachment/">Learn more</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== I ===== -->
+  <section class="tap-gl-section" id="g-i">
+    <div class="tap-gl-letter"><span class="l">I</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Inner Child</h3>
+        <p>A way of describing the younger, emotionally vulnerable part of the self that still carries early needs and wounds. Reconnecting with it is central to many attachment-repair approaches.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== M ===== -->
+  <section class="tap-gl-section" id="g-m">
+    <div class="tap-gl-letter"><span class="l">M</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Mentalization</h3>
+        <p>The ability to understand behavior — your own and other people's — in terms of underlying mental states like feelings, needs, and intentions. Secure attachment supports it, and it can be strengthened in therapy.</p>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Mindfulness</h3>
+        <p>Paying attention to the present moment with openness and without judgment. It supports emotion regulation and helps interrupt automatic attachment reactions.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/emotional-hygiene/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Misattunement</h3>
+        <p>Moments when a caregiver misreads or misses a child's emotional signals. Occasional misattunement is normal and repairable; chronic misattunement can shape insecure attachment.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== P ===== -->
+  <section class="tap-gl-section" id="g-p">
+    <div class="tap-gl-letter"><span class="l">P</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Proximity Seeking</h3>
+        <p>Behavior aimed at gaining or keeping closeness to an attachment figure, especially under stress. It's a core feature of how the attachment system operates throughout life.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/attachment-bond-relationships/">Learn more</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== S ===== -->
+  <section class="tap-gl-section" id="g-s">
+    <div class="tap-gl-letter"><span class="l">S</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Schema Therapy</h3>
+        <p>An integrative therapy that targets long-standing maladaptive schemas formed in childhood, blending cognitive, behavioral, and attachment-based techniques.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/schema-therapy/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Self-Soothing</h3>
+        <p>The ability to calm your own nervous system without relying on someone else. It grows out of early co-regulation, and is often harder for those with insecure attachment.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/blog/self-regulation-anxious-attachment-triggers/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Sympathetic Nervous System</h3>
+        <p>The branch of the ANS behind the "fight-or-flight" response. It ramps up arousal in the face of perceived threat — including relational threats like rejection or conflict.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== T ===== -->
+  <section class="tap-gl-section" id="g-t">
+    <div class="tap-gl-letter"><span class="l">T</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Therapeutic Relationship / Alliance</h3>
+        <p>The trusting, collaborative bond between client and therapist. For many people it becomes a corrective experience that models what secure attachment feels like.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/psychology/attachment-based-therapy/">Learn more</a>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Transference</h3>
+        <p>When feelings and patterns from earlier relationships get unconsciously redirected onto someone in the present — often a therapist or a partner.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== V ===== -->
+  <section class="tap-gl-section" id="g-v">
+    <div class="tap-gl-letter"><span class="l">V</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Vagus Nerve</h3>
+        <p>A major nerve in the parasympathetic system that helps the body shift into calm and connection. Its tone is linked to how well we self-soothe and stay socially engaged.</p>
+      </div>
+
+      <div class="tap-gl-card">
+        <h3>Validation</h3>
+        <p>Acknowledging another person's feelings as understandable and real, without necessarily agreeing with them. It lowers defensiveness and supports co-regulation.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== W ===== -->
+  <section class="tap-gl-section" id="g-w">
+    <div class="tap-gl-letter"><span class="l">W</span><span class="bar"></span></div>
+    <div class="tap-gl-grid">
+
+      <div class="tap-gl-card">
+        <h3>Window of Tolerance</h3>
+        <p>The zone of arousal where you can feel and think at the same time. Outside it, we tip into hyperarousal (overwhelm) or hypoarousal (shutdown) — patterns shaped by attachment history.</p>
+        <a class="tap-gl-link" href="https://www.attachmentproject.com/emotional-regulation/">Learn more</a>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+<!-- ===== END GLOSSARY ===== -->
+
+</body>
+</html>
